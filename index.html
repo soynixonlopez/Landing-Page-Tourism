@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Agencia de turismo en Panamá - Viajes a las mejores playas del país. Descubre paraísos tropicales únicos.">
+    <title>Panama Paradise Tours - Tu Agencia de Turismo en Panamá</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="logo">
+                <svg class="logo-svg" viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" style="stop-color:#0066cc;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#00b8d4;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="18" cy="20" r="15" fill="url(#logoGrad)"/>
+                    <path d="M 10 17 Q 12 12 18 12 Q 24 12 26 17 Q 26 22 23 24 Q 16 26 18 32 Q 14 26 9 24 Q 10 22 10 17 Z" fill="white" opacity="0.95"/>
+                    <circle cx="14" cy="18" r="2" fill="#0066cc"/>
+                    <circle cx="22" cy="18" r="2" fill="#0066cc"/>
+                    <path d="M 13 22 Q 18 24 23 22" stroke="#0066cc" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                    <text x="38" y="26" font-family="Poppins, sans-serif" font-size="18" font-weight="700" fill="url(#logoGrad)">Panama Paradise</text>
+                </svg>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#destinos">Destinos</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#testimonios">Testimonios</a></li>
+                <li><a href="#contacto" class="btn-cta-nav">Reservar Ahora</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Descubre las Playas Más Hermosas de Panamá</h1>
+            <p class="hero-subtitle">Experiencias inolvidables en paraísos tropicales únicos</p>
+            <div class="hero-buttons">
+                <a href="#destinos" class="btn btn-primary">Explorar Destinos</a>
+                <a href="https://wa.me/50763248854?text=Hola,%20me%20interesa%20información%20sobre%20tus%20tours%20a%20las%20playas%20de%20Panamá" target="_blank" class="btn btn-whatsapp">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="vertical-align: middle; margin-right: 8px;">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                    </svg>
+                    Contactar por WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">✈️</div>
+                    <h3>Viajes Organizados</h3>
+                    <p>Todo planificado para que solo disfrutes</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏖️</div>
+                    <h3>Playas Exclusivas</h3>
+                    <p>Acceso a los mejores destinos del país</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Mejores Precios</h3>
+                    <p>Ofertas especiales y paquetes exclusivos</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⭐</div>
+                    <h3>Experiencia Garantizada</h3>
+                    <p>Más de 10 años creando recuerdos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinos" class="destinations">
+        <div class="container">
+            <div class="section-header">
+                <h2>Destinos Populares</h2>
+                <p>Explora las playas más hermosas de Panamá</p>
+            </div>
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1539650116574-75c0c6d73a69?w=800&h=600&fit=crop&q=85" alt="Bocas del Toro" loading="lazy">
+                        <div class="destination-overlay">
+                            <div class="destination-price">Desde $299</div>
+                        </div>
+                    </div>
+                    <div class="destination-content">
+                        <h3>Bocas del Toro</h3>
+                        <p>Arquipiélago paradisíaco con aguas cristalinas y vida marina única</p>
+                        <ul class="destination-features">
+                            <li>🏝️ Islas vírgenes</li>
+                            <li>🤿 Snorkel y buceo</li>
+                            <li>🌴 Selva tropical</li>
+                        </ul>
+                        <div class="destination-actions">
+                            <a href="#contacto" class="btn-destination">Reservar</a>
+                            <a href="#" class="btn-whatsapp-destination" data-destination="Bocas del Toro" aria-label="WhatsApp">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&h=600&fit=crop&q=85" alt="San Blas" loading="lazy">
+                        <div class="destination-overlay">
+                            <div class="destination-price">Desde $349</div>
+                        </div>
+                    </div>
+                    <div class="destination-content">
+                        <h3>San Blas</h3>
+                        <p>Archipiélago indígena con playas de arena blanca y cultura única</p>
+                        <ul class="destination-features">
+                            <li>🏝️ 365 islas</li>
+                            <li>👨‍👩‍👧‍👦 Cultura Guna</li>
+                            <li>🏄 Actividades acuáticas</li>
+                        </ul>
+                        <div class="destination-actions">
+                            <a href="#contacto" class="btn-destination">Reservar</a>
+                            <a href="#" class="btn-whatsapp-destination" data-destination="Bocas del Toro" aria-label="WhatsApp">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&h=600&fit=crop&q=85" alt="Isla Contadora" loading="lazy">
+                        <div class="destination-overlay">
+                            <div class="destination-price">Desde $249</div>
+                        </div>
+                    </div>
+                    <div class="destination-content">
+                        <h3>Isla Contadora</h3>
+                        <p>Isla exclusiva en el Pacífico con playas doradas y lujo natural</p>
+                        <ul class="destination-features">
+                            <li>🌊 Aguas tranquilas</li>
+                            <li>🐬 Avistamiento de delfines</li>
+                            <li>🏖️ Playa perfecta</li>
+                        </ul>
+                        <div class="destination-actions">
+                            <a href="#contacto" class="btn-destination">Reservar</a>
+                            <a href="#" class="btn-whatsapp-destination" data-destination="Bocas del Toro" aria-label="WhatsApp">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1504898770365-14f8406d9d71?w=800&h=600&fit=crop&q=85" alt="Playa Venao" loading="lazy">
+                        <div class="destination-overlay">
+                            <div class="destination-price">Desde $199</div>
+                        </div>
+                    </div>
+                    <div class="destination-content">
+                        <h3>Playa Venao</h3>
+                        <p>Paraíso para surfistas con olas perfectas y ambiente relajado</p>
+                        <ul class="destination-features">
+                            <li>🏄 Surf de clase mundial</li>
+                            <li>🌅 Atardeceres increíbles</li>
+                            <li>🎣 Pesca deportiva</li>
+                        </ul>
+                        <div class="destination-actions">
+                            <a href="#contacto" class="btn-destination">Reservar</a>
+                            <a href="#" class="btn-whatsapp-destination" data-destination="Bocas del Toro" aria-label="WhatsApp">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=600&fit=crop&q=85" alt="Isla Taboga" loading="lazy">
+                        <div class="destination-overlay">
+                            <div class="destination-price">Desde $179</div>
+                        </div>
+                    </div>
+                    <div class="destination-content">
+                        <h3>Isla Taboga</h3>
+                        <p>La isla de las flores, a solo 20 km de la capital</p>
+                        <ul class="destination-features">
+                            <li>🌸 Flora exótica</li>
+                            <li>🚤 Fácil acceso</li>
+                            <li>🏛️ Historia colonial</li>
+                        </ul>
+                        <div class="destination-actions">
+                            <a href="#contacto" class="btn-destination">Reservar</a>
+                            <a href="#" class="btn-whatsapp-destination" data-destination="Bocas del Toro" aria-label="WhatsApp">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=800&h=600&fit=crop&q=85" alt="Parque Nacional Coiba" loading="lazy">
+                        <div class="destination-overlay">
+                            <div class="destination-price">Desde $399</div>
+                        </div>
+                    </div>
+                    <div class="destination-content">
+                        <h3>Parque Nacional Coiba</h3>
+                        <p>Patrimonio de la UNESCO con biodiversidad marina única</p>
+                        <ul class="destination-features">
+                            <li>🐋 Ballenas y tiburones</li>
+                            <li>🤿 Buceo premium</li>
+                            <li>🌿 Naturaleza virgen</li>
+                        </ul>
+                        <div class="destination-actions">
+                            <a href="#contacto" class="btn-destination">Reservar</a>
+                            <a href="#" class="btn-whatsapp-destination" data-destination="Bocas del Toro" aria-label="WhatsApp">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestros Servicios</h2>
+                <p>Todo lo que necesitas para tu viaje perfecto</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-item">
+                    <h3>🚌 Transporte</h3>
+                    <p>Recogida en tu hotel y transporte cómodo a todos los destinos</p>
+                </div>
+                <div class="service-item">
+                    <h3>🏨 Hospedaje</h3>
+                    <p>Hoteles y resorts cuidadosamente seleccionados para tu comodidad</p>
+                </div>
+                <div class="service-item">
+                    <h3>🍽️ Alimentación</h3>
+                    <p>Comidas incluidas con opciones locales e internacionales</p>
+                </div>
+                <div class="service-item">
+                    <h3>🎯 Guías Expertos</h3>
+                    <p>Guías locales bilingües con conocimiento profundo de cada destino</p>
+                </div>
+                <div class="service-item">
+                    <h3>🎉 Actividades</h3>
+                    <p>Snorkel, buceo, kayak, caminatas y más actividades incluidas</p>
+                </div>
+                <div class="service-item">
+                    <h3>📞 Soporte 24/7</h3>
+                    <p>Asistencia durante todo tu viaje, cuando la necesites</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonios" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Lo Que Dicen Nuestros Clientes</h2>
+                <p>Miles de viajeros felices confían en nosotros</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Una experiencia increíble. Las playas de Bocas del Toro son realmente un paraíso. El servicio fue impecable y la organización perfecta."</p>
+                    <div class="testimonial-author">
+                        <strong>María González</strong>
+                        <span>Ciudad de Panamá</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"San Blas superó todas mis expectativas. Las islas son hermosas y la cultura Guna es fascinante. Definitivamente volveré."</p>
+                    <div class="testimonial-author">
+                        <strong>Carlos Rodríguez</strong>
+                        <span>David, Chiriquí</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"El mejor viaje que hemos tenido. Desde el transporte hasta las actividades, todo fue perfecto. ¡Altamente recomendado!"</p>
+                    <div class="testimonial-author">
+                        <strong>Ana Martínez</strong>
+                        <span>Santiago, Veraguas</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>¿Listo para Tu Aventura en Panamá?</h2>
+                <p>Reserva ahora y obtén un 10% de descuento en tu primer viaje</p>
+                <div class="cta-buttons">
+                    <a href="#contacto" class="btn btn-primary btn-large">Reservar Ahora</a>
+                    <a href="https://wa.me/50763248854?text=Hola,%20quiero%20reservar%20y%20obtener%20el%2010%%20de%20descuento" target="_blank" class="btn btn-whatsapp btn-large">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="vertical-align: middle; margin-right: 8px;">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                        </svg>
+                        WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Reserva Tu Viaje</h2>
+                <p>Completa el formulario y nos pondremos en contacto contigo</p>
+            </div>
+            
+            <!-- Contact Info Top -->
+            <div class="contact-info-top">
+                <div class="contact-info-card">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-info-text">
+                        <strong>Dirección</strong>
+                        <p>Ciudad de Panamá, Panamá</p>
+                    </div>
+                </div>
+                <div class="contact-info-card">
+                    <div class="contact-icon">💬</div>
+                    <div class="contact-info-text">
+                        <strong>WhatsApp</strong>
+                        <p><a href="https://wa.me/50763248854" target="_blank">+507 6324-8854</a></p>
+                    </div>
+                </div>
+                <div class="contact-info-card">
+                    <div class="contact-icon">🕐</div>
+                    <div class="contact-info-text">
+                        <strong>Horario</strong>
+                        <p>Lun - Vie: 9:00 AM - 6:00 PM<br>
+                        Sábados: 9:00 AM - 2:00 PM</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-wrapper">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nombre Completo *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Teléfono *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="destination">Destino de Interés *</label>
+                        <select id="destination" name="destination" required>
+                            <option value="">Selecciona un destino</option>
+                            <option value="bocas">Bocas del Toro</option>
+                            <option value="sanblas">San Blas</option>
+                            <option value="contadora">Isla Contadora</option>
+                            <option value="venao">Playa Venao</option>
+                            <option value="taboga">Isla Taboga</option>
+                            <option value="coiba">Parque Nacional Coiba</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Fecha de Viaje *</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Número de Personas *</label>
+                        <input type="number" id="guests" name="guests" min="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" name="message" rows="4"></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary btn-full">Enviar Solicitud</button>
+                        <a href="https://wa.me/50763248854?text=Hola,%20quiero%20reservar%20un%20tour%20a%20las%20playas%20de%20Panamá" target="_blank" class="btn btn-whatsapp btn-full">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="vertical-align: middle; margin-right: 8px;">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                            </svg>
+                            Contactar por WhatsApp
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/50763248854?text=Hola,%20me%20interesa%20información%20sobre%20tus%20tours%20a%20las%20playas%20de%20Panamá" 
+       target="_blank" 
+       class="whatsapp-float" 
+       aria-label="Contactar por WhatsApp">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="white">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+        <span class="whatsapp-pulse"></span>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>
+                        <svg class="footer-logo" viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="footerLogoGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#e0e0e0;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="18" cy="20" r="15" fill="url(#footerLogoGrad)"/>
+                            <path d="M 10 17 Q 12 12 18 12 Q 24 12 26 17 Q 26 22 23 24 Q 16 26 18 32 Q 14 26 9 24 Q 10 22 10 17 Z" fill="#2c3e50" opacity="0.95"/>
+                            <circle cx="14" cy="18" r="2" fill="white"/>
+                            <circle cx="22" cy="18" r="2" fill="white"/>
+                            <path d="M 13 22 Q 18 24 23 22" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                            <text x="38" y="26" font-family="Poppins, sans-serif" font-size="18" font-weight="700" fill="white">Panama Paradise</text>
+                        </svg>
+                    </h3>
+                    <p>Tu agencia de confianza para descubrir las playas más hermosas de Panamá.</p>
+                    
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#destinos">Destinos</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#testimonios">Testimonios</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Destinos</h4>
+                    <ul>
+                        <li><a href="#destinos">Bocas del Toro</a></li>
+                        <li><a href="#destinos">San Blas</a></li>
+                        <li><a href="#destinos">Isla Contadora</a></li>
+                        <li><a href="#destinos">Playa Venao</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><a href="tel:+50763248854">📞 +507 6324-8854</a></li>
+                        <li><a href="https://wa.me/50763248854" target="_blank">💬 WhatsApp</a></li>
+                        <li>✉️ info@panamaparadis.com</li>
+                        <li>📍 Ciudad de Panamá</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Panama Paradise Tours. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
